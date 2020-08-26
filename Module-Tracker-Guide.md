@@ -47,3 +47,13 @@ Example:
 1. discard and try setting the primary developer as the same name as one of the contributors(will trigger similar error)
 1. Attempt same concept with primary category and additional categories.
 1. go to employee page and select abigail and navigate to the module tracker page. (this will display all modules that she is apart of and what she has done for those modules (develop,design,contribute).
+1. go to project module, select the edit button on the office kanban record and navigate to the module tracker page.( this will display all modules that are used in that project)
+1. Now go to module tracker demo records. Select the customer link and navigate to module tracker page. This will display what modules are used for that customer.
+1. go back to module tracker main page Search options are available on all fields.
+1. Group by options are available on 4 fields.
+1. go to configurations menu and select sub menu categories.
+1. create a new category and save
+1. do the same for dependencies
+1. Try to create a negative record for versions. This should prompt you with an error that numbers can not be negative. create a record with a positive number. It will throw an error if there is a value that already exists in the database.
+1. Navigate back to module finder and create a record with the new customized values.
+
