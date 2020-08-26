@@ -24,8 +24,18 @@ Example:
 **$python3 odoo-bin --addons-path=addons,TestModule/**
 Setup a database and install the module tracker app with demo data.
 
-Unique module name test
-* Step 1: Open up Module Tracker app and click on create.
-* Step 2: Enter a module name and save. 
-* Step 3: Create another record with the same name and you should be prompted with The Module Name must be unique.
+### Rules
+1. SQL rule-Names must be unique for module name, categories, dependencies and versions
+1. constraint rule- If project is selected the customer will automatically be selected. Changes can be made after this auto-fill is completed
+1. constraint rule- Primary designer/developer can not be added to additional contributors or vice versa.
+1. constrain rule- Primary category can not be added to additional categories or vice versa.
+1. No create/edits to fields are allow when entered in to form view.
+
+### Features
+1. Chatter Tracks changes made to the form view.
+1. Primary developer/designer/contributors are recorded under their respective employee form view notebook.
+1. Customer and Project have similar form view notebook tabs which contain the module that they have been associated with.
+1. There are 2 users regular access users and managers. Managers must be toggle in the user's settings by clicking the checkbox.
+1. Regular users have access to all SQL options but Delete. Managers have full access rights.
+1. On deletion of a configured setting the content will be wiped from the records containing them.
 
