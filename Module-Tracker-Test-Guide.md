@@ -19,10 +19,10 @@ Note:Each record will need to be manually created.
 * Additional categories 
 
 
-After cloning the repository and running odoo-bin with the path directory
+* After cloning the repository and running odoo-bin with the path directory
 Example: 
 **$python3 odoo-bin --addons-path=addons,TestModule/**
-Setup a database and install the module tracker app with demo data.
+* Setup a database and install the module tracker app with demo data.
 
 ### Rules
 1. SQL rule-Names must be unique for module name, categories, dependencies and versions
