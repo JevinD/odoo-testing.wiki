@@ -1,3 +1,4 @@
+***
 NOTE: TestModule contains my personal add on modules. This test guide is for mod_tracker.
 
 Description: This module will be used for keeping track of OSI's private and public modules through tracking all fields listed below. 
@@ -22,9 +23,9 @@ After cloning the repository and running odoo-bin with the path directory
 Example: 
 **$python3 odoo-bin --addons-path=addons,TestModule/**
 Setup a database and install the module tracker app with demo data.
-Unique module name test
-Step 1: Open up Module Tracker app and click on create.
-Step 2: Enter a module name and save. 
-Step 3: Create another record with the same name and you should be prompted with The Module Name must be unique.
 
+Unique module name test
+* Step 1: Open up Module Tracker app and click on create.
+* Step 2: Enter a module name and save. 
+* Step 3: Create another record with the same name and you should be prompted with The Module Name must be unique.
 
