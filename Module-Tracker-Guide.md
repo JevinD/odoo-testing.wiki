@@ -38,3 +38,12 @@ Example:
 1. Regular users have access to all SQL options but Delete. Managers have full access rights.
 1. On deletion of a configured setting the content will be wiped from the records containing them.
 
+### Test Cases
+1. Create a module record this will require a name.
+1. Attempt to Delete module. (user should not be able to delete)
+1. Go to user settings and toggle module manager. 
+1. Refresh page and go back to module tracker and delete record( should be able to delete record with new access rights)
+1. access created module record and set primary designer and contributors to the same name.( This will trigger an error on save)
+1. discard and try setting the primary developer as the same name as one of the contributors(will trigger similar error)
+1. Attempt same concept with primary category and additional categories.
+1. go to employee page and select abigail and navigate to the module tracker page. (this will display all modules that she is apart of and what she has done for those modules (develop,design,contribute).
