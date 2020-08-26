@@ -1,8 +1,7 @@
 ***
-NOTE: TestModule contains my personal add on modules. This test guide is for mod_tracker.
-
-Description: This module will be used for keeping track of OSI's private and public modules through tracking all fields listed below. 
-Note:Each record will need to be manually created.
+### Description
+This module will be used for keeping track of OSI's private and public modules through tracking all fields listed below. 
+Note: Each record will need to be manually created.
 * Name: **REQUIRED**
 * Module type
 * Customers
@@ -18,11 +17,11 @@ Note:Each record will need to be manually created.
 * Primary Category
 * Additional categories 
 
-
-* After cloning the repository and running odoo-bin with the path directory
+### Instructions
+1.  After cloning the repository and running odoo-bin with the path directory
 Example: 
-**$python3 odoo-bin --addons-path=addons,TestModule/**
-* Setup a database and install the module tracker app with demo data.
+**$python3 odoo-bin --addons-path=addons,TestModule/ -i mod_tracker**
+1. Setup a database and install the module tracker app with demo data.
 
 ### Rules
 1. SQL rule-Names must be unique for module name, categories, dependencies and versions
