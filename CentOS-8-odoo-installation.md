@@ -1,4 +1,4 @@
-##visual studio code install
+## visual studio code install
 * sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
 * sudo nano /etc/yum.repos.d/vscode.repo
 ### copy into file
