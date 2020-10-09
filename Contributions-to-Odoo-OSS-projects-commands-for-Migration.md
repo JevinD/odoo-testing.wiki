@@ -4,6 +4,7 @@
 * git remote add ursais https://github.com/ursais/field-service
 * origin OCA
 * ursais ursais
+* (START HERE IF you have a field-service folder for)
 * git checkout -b 13.0-mig-fieldservice_geoengine
 * git format-patch --keep-subject --stdout origin/13.0..origin/12.0 -- fieldservice_geoengine | git am -3 --keep
 * pre-commit run -a
