@@ -1,0 +1,2 @@
+* 2020-10-12 16:14:48,340 5581 ERROR openerp_test odoo.modules.loading: Some modules have inconsistent states, some dependencies may be missing: ['fieldservice_sign']
+* fix the travis.yml by excluding modules that have dependencies on enterprise
